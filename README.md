@@ -1,4 +1,4 @@
-# Literaki
+# Literaki Lounge
 
 The Polish colour-bonus crossword tile game, in your browser. Two to four players,
 a chess clock, and four playable languages.
@@ -15,3 +15,5 @@ a chess clock, and four playable languages.
 
 The source code lives in a private repository. This one is here for the wiki and
 for your tickets — nothing else.
+
+Published by robmar.
